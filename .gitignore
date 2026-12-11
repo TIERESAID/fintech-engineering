@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+*.sqlite3
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Node.js
+node_modules/
+
+# Credentials
+*.pem
+*.key
+
+# Private course materials
+private-materials/
+*.pdf
+*.zip
+*.docx
